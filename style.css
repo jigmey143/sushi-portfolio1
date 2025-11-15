@@ -1,0 +1,69 @@
+body {
+  font-family: 'Helvetica Neue', sans-serif;
+  margin: 0;
+  background: url('images/sushi-bg.jpg') center/cover fixed no-repeat;
+  position: relative;
+  background-color: #fafafa;
+  color: #333;
+  text-align: center;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.6); /* adjust opacity here */
+  z-index: 0;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: #333;
+  padding: 2rem;
+}
+
+header {
+  background-color: #fff;
+  padding: 2rem 1rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+h1 {
+  margin-bottom: 0.5rem;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.item {
+  background-color: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 1rem;
+  transition: transform 0.2s;
+}
+
+.item:hover {
+  transform: translateY(-5px);
+}
+
+.item img {
+  width: 100%;
+  border-radius: 0.75rem;
+  object-fit: cover;
+}
+
+footer {
+  padding: 1rem;
+  background-color: #fff;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+}
